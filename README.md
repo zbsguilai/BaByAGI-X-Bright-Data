@@ -15,7 +15,7 @@ BabyAGI 作为开源 AI Agent 领域的明星项目，GitHub 星标超 2.2 万�
 
 > 因 GitHub 单文件 100MB 限制，演示 mp4 未纳入仓库；将同名文件置于本目录后，本地或 GitHub 页面即可播放。
 
-[B 站演示 · BV1GYwrzfECQ](https://www.bilibili.com/video/BV1GYwrzfECQ/)
+[演示视频 · BV1GYwrzfECQ](https://www.bilibili.com/video/BV1GYwrzfECQ/)
 
 体验地址：[Bright Data](https://www.bright.cn/blog/ai/babyagi-with-bright-data/?utm_source=brand&utm_campaign=brnd-mkt_cn_csdn_bujiaomao202603&promo=brd25)
 

@@ -2,5 +2,3 @@
 .venv/
 encryption_key.json
 funztionz.db
-# GitHub 单文件上限 100MB，演示 mp4 体积过大请用 Releases / LFS / 外链
-*.mp4
