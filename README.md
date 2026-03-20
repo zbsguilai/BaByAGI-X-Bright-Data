@@ -1,3 +1,5 @@
+## 项目简介
+
 BabyAGI 作为开源 AI Agent 领域的明星项目，GitHub 星标超 2.2 万。它用 LLM 做推理、向量库当记忆，再通过 functionz 函数框架让 AI 自己生成、注册、执行函数，实现任务的自动化闭环。
 
 
@@ -14,11 +16,13 @@ BabyAGI 作为开源 AI Agent 领域的明星项目，GitHub 星标超 2.2 万�
 演示视频：
 
 
-[演示视频 · BV1GYwrzfECQ](https://www.bilibili.com/video/BV1GYwrzfECQ/)
+## 演示视频
+[BabyAGI 集成 BrightData 自定义函数实现 AI 联网 ](https://www.bilibili.com/video/BV1GYwrzfECQ/)
 
-体验地址：[Bright Data](https://www.bright.cn/blog/ai/babyagi-with-bright-data/?utm_source=brand&utm_campaign=brnd-mkt_cn_csdn_bujiaomao202603&promo=brd25)
+## 体验地址
+[Bright Data](https://www.bright.cn/blog/ai/babyagi-with-bright-data/?utm_source=brand&utm_campaign=brnd-mkt_cn_csdn_bujiaomao202603&promo=brd25)
 
-了解更多详细内容
+## 了解更多详细内容
 
 ![Bright Data](brightData.png)
 
