@@ -15,10 +15,14 @@ BabyAGI 作为开源 AI Agent 领域的明星项目，GitHub 星标超 2.2 万�
 
 > 因 GitHub 单文件 100MB 限制，演示 mp4 未纳入仓库；将同名文件置于本目录后，本地或 GitHub 页面即可播放。
 
-<video src="BabyAGI 集成 BrightData 自定义函数实现 AI 联网.mp4" controls width="100%"></video>
+[B 站演示 · BV1GYwrzfECQ](https://www.bilibili.com/video/BV1GYwrzfECQ/)
 
 体验地址：[Bright Data](https://www.bright.cn/blog/ai/babyagi-with-bright-data/?utm_source=brand&utm_campaign=brnd-mkt_cn_csdn_bujiaomao202603&promo=brd25)
 
 了解更多详细内容
 
 ![Bright Data](brightData.png)
+
+
+
+
