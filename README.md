@@ -13,7 +13,6 @@ BabyAGI 作为开源 AI Agent 领域的明星项目，GitHub 星标超 2.2 万�
 这一期，我们就从原理到实践，带你看懂：为什么要给自主 AI Agent 接入网络数据？如何用自定义函数，把 Bright Data 的 SERP、Web Unlocker、Scraping API 无缝融入 BabyAGI？让你的 AI Agent 真正变成能联网、能进化、能干活的实用工具。
 演示视频：
 
-> 因 GitHub 单文件 100MB 限制，演示 mp4 未纳入仓库；将同名文件置于本目录后，本地或 GitHub 页面即可播放。
 
 [演示视频 · BV1GYwrzfECQ](https://www.bilibili.com/video/BV1GYwrzfECQ/)
 
